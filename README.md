@@ -1,3 +1,6 @@
+# Bu programın geliştirmesinde büyük oranla Codex kullanılmıştır.
+# Doğruluk için test edilmesi önerilir.
+
 # PrimeDiscovery
 
 PrimeDiscovery, C++20 ile geliştirilen ve Mersenne sayıları üzerinde çalışan bir asal sayı araştırma prototipidir. Proje küçük, bilinen örneklerden başlayarak Mersenne sayısı üretimini ve Lucas–Lehmer asallık sınamasını öğrenmek ve geliştirmek amacıyla hazırlanmıştır.
