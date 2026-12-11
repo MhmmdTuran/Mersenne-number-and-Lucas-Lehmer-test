@@ -1,0 +1,4 @@
+C:/Users/Muhammed/Desktop/asal/build-optimized/CMakeFiles/primediscovery.dir
+C:/Users/Muhammed/Desktop/asal/build-optimized/CMakeFiles/prime_discovery.dir
+C:/Users/Muhammed/Desktop/asal/build-optimized/CMakeFiles/edit_cache.dir
+C:/Users/Muhammed/Desktop/asal/build-optimized/CMakeFiles/rebuild_cache.dir

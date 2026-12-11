@@ -1,0 +1,9 @@
+# ninja log v7
+5	921	8186986069572379	CMakeFiles/primediscovery.dir/src/big_int_engine.cpp.obj	618ef13d9f84251a
+7	1550	8186986069592831	CMakeFiles/primediscovery.dir/src/mersenne_primality.cpp.obj	58e5c35b24b16d68
+1551	1618	8186986085034844	libprimediscovery.a	60e9565de160db18
+9	1749	8186986069612376	CMakeFiles/prime_discovery.dir/src/main.cpp.obj	667ebe421401c7e3
+1749	1865	8186986087027843	prime_discovery.exe	f31259397eb0e4ac
+10	1370	8186991188011505	CMakeFiles/primediscovery.dir/src/mersenne_primality.cpp.obj	58e5c35b24b16d68
+1371	1450	8186991201652353	libprimediscovery.a	60e9565de160db18
+1450	1572	8186991202379541	prime_discovery.exe	f31259397eb0e4ac
